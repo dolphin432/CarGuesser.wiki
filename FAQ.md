@@ -12,4 +12,4 @@ A: If you replaced stats.json with a new version, stats reset. Keep your old sta
 **Q: Can I suggest a car?**
 A: Yes! Open an issue on GitHub or comment on Reddit.(ayvaavcisi123)
 **Q: The game is in English but I want another language. How do I change it?**
-A: Open the game, click Settings, and select your language. Currently available: English, Türkçe(Turkish), Deutsch(German), Polski(Polish).
+A: Open the game, click Settings, and select your language. Currently available: English, Türkçe(Turkish), Deutsch(German), Polski(Polish) chinese and french(update 3)
